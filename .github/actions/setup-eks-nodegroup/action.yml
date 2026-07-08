@@ -175,6 +175,9 @@ runs:
 
         cat ./nodegroup-details.yaml >> ./eks-nodegroups.yaml
 
+        echo "DEBUG eks-nodegroups.yaml:"
+        cat eks-nodegroups.yaml
+
         TIMEOUT_ARG=""
         if [ -n "${{ inputs.timeout }}" ]; then
           TIMEOUT_ARG="--timeout=${{ inputs.timeout }}"
