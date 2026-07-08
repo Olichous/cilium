@@ -13,8 +13,8 @@ on:
       - v1.17
   push:
     branches:
-      - main
-      - ft/main/**
+      - v1.20
+      - ft/v1.20/**
   merge_group:
     types: [checks_requested]
 
